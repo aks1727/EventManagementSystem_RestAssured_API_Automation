@@ -1,0 +1,40 @@
+===== GET View Customer List Logs =====
+Timestamp: 2025-08-13T15:04:34.941869100
+Status Code: 200
+Customer List:
+Customer ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+----------------------------------
+Customer ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+----------------------------------
+===== GET View Customer List Logs =====
+Timestamp: 2025-08-13T15:29:33.673769
+Status Code: 200
+Customer List:
+Customer ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+----------------------------------
+Customer ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+----------------------------------

@@ -1,0 +1,24 @@
+===== GET Customer By Mobile Logs =====
+Timestamp: 2025-08-13T15:04:36.478476500
+Status Code: 200
+Customer Details:
+ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+=======================================
+===== GET Customer By Mobile Logs =====
+Timestamp: 2025-08-13T15:29:35.362620600
+Status Code: 200
+Customer Details:
+ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+=======================================

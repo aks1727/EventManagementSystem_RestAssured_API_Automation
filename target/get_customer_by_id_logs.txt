@@ -1,0 +1,24 @@
+===== GET Customer By ID Logs =====
+Timestamp: 2025-08-13T15:04:35.737316500
+Status Code: 200
+Customer Details:
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+===================================
+===== GET Customer By ID Logs =====
+Timestamp: 2025-08-13T15:29:34.559733600
+Status Code: 200
+Customer Details:
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+===================================

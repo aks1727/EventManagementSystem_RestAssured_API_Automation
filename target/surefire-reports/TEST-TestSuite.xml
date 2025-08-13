@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="12.813" tests="9" errors="0" skipped="0" failures="4">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\Projects\TestingProjects\EventManagementSystem_Restassured\target\test-classes;E:\Projects\TestingProjects\EventManagementSystem_Restassured\target\classes;C:\Users\kumar\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\kumar\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\kumar\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\kumar\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\kumar\.m2\repository\io\rest-assured\rest-assured\5.5.5\rest-assured-5.5.5.jar;C:\Users\kumar\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\kumar\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\kumar\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\kumar\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\kumar\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\kumar\.m2\repository\io\rest-assured\json-path\5.5.5\json-path-5.5.5.jar;C:\Users\kumar\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\kumar\.m2\repository\io\rest-assured\rest-assured-common\5.5.5\rest-assured-common-5.5.5.jar;C:\Users\kumar\.m2\repository\io\rest-assured\xml-path\5.5.5\xml-path-5.5.5.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\kumar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-junit\7.20.1\cucumber-junit-7.20.1.jar;C:\Users\kumar\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\kumar\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\kumar\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\kumar\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\kumar\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\kumar\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\kumar\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\kumar\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.12.3\jackson-databind-2.12.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.12.3\jackson-annotations-2.12.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.12.3\jackson-core-2.12.3.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\kumar\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\kumar\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\kumar\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\kumar\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\kumar\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\kumar\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\kumar\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\kumar\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\kumar\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\kumar\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\kumar\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\kumar\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\kumar\.m2\repository\org\jsoup\jsoup\1.15.3\jsoup-1.15.3.jar;C:\Users\kumar\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\kumar\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\kumar\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\kumar\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Users\kumar\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\kumar\AppData\Local\Temp\surefire1165426332131239935\surefirebooter-20250813152911165_3.jar C:\Users\kumar\AppData\Local\Temp\surefire1165426332131239935 2025-08-13T15-29-10_930-jvmRun1 surefire-20250813152911165_1tmp surefire_0-20250813152911165_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\Projects\TestingProjects\EventManagementSystem_Restassured\target\test-classes;E:\Projects\TestingProjects\EventManagementSystem_Restassured\target\classes;C:\Users\kumar\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\kumar\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\kumar\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\kumar\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\kumar\.m2\repository\io\rest-assured\rest-assured\5.5.5\rest-assured-5.5.5.jar;C:\Users\kumar\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\kumar\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\kumar\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\kumar\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\kumar\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\kumar\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\kumar\.m2\repository\io\rest-assured\json-path\5.5.5\json-path-5.5.5.jar;C:\Users\kumar\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\kumar\.m2\repository\io\rest-assured\rest-assured-common\5.5.5\rest-assured-common-5.5.5.jar;C:\Users\kumar\.m2\repository\io\rest-assured\xml-path\5.5.5\xml-path-5.5.5.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\kumar\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\kumar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\kumar\.m2\repository\io\cucumber\cucumber-junit\7.20.1\cucumber-junit-7.20.1.jar;C:\Users\kumar\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\kumar\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\kumar\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\kumar\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\kumar\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\kumar\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\kumar\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\kumar\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.12.3\jackson-databind-2.12.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.12.3\jackson-annotations-2.12.3.jar;C:\Users\kumar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.12.3\jackson-core-2.12.3.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\kumar\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\kumar\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\kumar\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\kumar\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\kumar\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\kumar\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\kumar\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\kumar\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\kumar\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\kumar\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\kumar\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\kumar\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\kumar\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\kumar\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\kumar\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\kumar\.m2\repository\org\jsoup\jsoup\1.15.3\jsoup-1.15.3.jar;C:\Users\kumar\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\kumar\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\kumar\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\kumar\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\kumar\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\kumar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="C:\Users\kumar\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\Projects\TestingProjects\EventManagementSystem_Restassured"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\kumar\AppData\Local\Temp\surefire1165426332131239935\surefirebooter-20250813152911165_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="23.0.2+7"/>
+    <property name="user.name" value="kumar"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-23.0.2+7"/>
+    <property name="localRepository" value="C:\Users\kumar\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\kumar\AppData\Local\Temp\"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="E:\Projects\TestingProjects\EventManagementSystem_Restassured"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\kumar\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/kumar/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604/jre/bin/server;C:/Users/kumar/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.2.v20250131-0604/jre/bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\PuTTY\;C:\Program Files\mvndaemon\maven-mvnd-1.0.1-windows-amd64\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.9\bin;C:\Program Files\OpenJDK\jdk-21\bin;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\kumar\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\kumar\AppData\Local\Programs\Python\Python310\;C:\Users\kumar\AppData\Local\Microsoft\WindowsApps;C:\Users\kumar\AppData\Roaming\npm;C:\Users\kumar\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\mingw64\mingw64\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\bin;;C:\Users\kumar\AppData\Local\Programs\mongosh\;C:\Users\kumar\AppData\Local\Programs\cursor\resources\app\bin;C:\WINDOWS\System32;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="23.0.2+7"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;To validate the POST Add Customer  request for invalid data&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for INVALID DATA&quot;](1)" classname="TestRunner.TestRunner" time="4.996">
+    <failure message="POST Add Customer failed for invalid data it accepted the invalid data expected [404] but found [200]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: POST Add Customer failed for invalid data it accepted the invalid data expected [404] but found [200]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.POST_Add_Customer_steps.validation_for_invalid_Data(POST_Add_Customer_steps.java:81)
+	at ✽.Validate the POST response invalid data(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:5)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: To validate the POST Add Customer  request for invalid data     # src/test/resources/Features/OnlineVegStore_InvalidData.feature:3
+  Given Enter the base URI and POST Add Customer request for invalid data # StepDefinations.POST_Add_Customer_steps.enter_the_base_uri_and_post_add_customer_request_for_invalid_data()
+  When Validate the POST response invalid data                            # StepDefinations.POST_Add_Customer_steps.validation_for_invalid_Data()
+      java.lang.AssertionError: POST Add Customer failed for invalid data it accepted the invalid data expected [404] but found [200]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.POST_Add_Customer_steps.validation_for_invalid_Data(POST_Add_Customer_steps.java:81)
+	at ✽.Validate the POST response invalid data(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:5)
+
+  Then Log the POST results                                               # StepDefinations.POST_Add_Customer_steps.log_the_post_results()
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the GET View Customer by Id request for invalid id&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for INVALID DATA&quot;](2)" classname="TestRunner.TestRunner" time="0.793">
+    <failure message="GET by ID request failed expected [200] but found [204]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: GET by ID request failed expected [200] but found [204]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.GET_ViewCustomerByID_Steps.validate_the_get_by_class_response(GET_ViewCustomerByID_Steps.java:30)
+	at ✽.Validate the GET by Class response(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:11)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: To validate the GET View Customer by Id request for invalid id # src/test/resources/Features/OnlineVegStore_InvalidData.feature:9
+  Given Enter the base URI and GET View Customer by Id request "11"      # StepDefinations.GET_ViewCustomerByID_Steps.enter_the_base_uri_and_get_view_customer_by_id_request(java.lang.String)
+  When Validate the GET by Class response                                # StepDefinations.GET_ViewCustomerByID_Steps.validate_the_get_by_class_response()
+      java.lang.AssertionError: GET by ID request failed expected [200] but found [204]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.GET_ViewCustomerByID_Steps.validate_the_get_by_class_response(GET_ViewCustomerByID_Steps.java:30)
+	at ✽.Validate the GET by Class response(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:11)
+
+  Then Log the GET by Class results                                      # StepDefinations.GET_ViewCustomerByID_Steps.log_the_get_by_class_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the GET View Customer by Mobile request for invalid mobile number&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for INVALID DATA&quot;](3)" classname="TestRunner.TestRunner" time="0.793">
+    <failure message="GET by Mobile request failed expected [200] but found [204]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: GET by Mobile request failed expected [200] but found [204]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.GET_ViewCustomerByMobileSteps.validate_the_get_list_response(GET_ViewCustomerByMobileSteps.java:30)
+	at ✽.Validate the GET List response(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:16)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: To validate the GET View Customer by Mobile request for invalid mobile number # src/test/resources/Features/OnlineVegStore_InvalidData.feature:14
+  Given Enter the base URI and GET View Customer by Mobile request "0123456789"         # StepDefinations.GET_ViewCustomerByMobileSteps.enter_the_base_uri_and_get_view_customer_by_mobile_request(java.lang.String)
+  When Validate the GET List response                                                   # StepDefinations.GET_ViewCustomerByMobileSteps.validate_the_get_list_response()
+      java.lang.AssertionError: GET by Mobile request failed expected [200] but found [204]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.GET_ViewCustomerByMobileSteps.validate_the_get_list_response(GET_ViewCustomerByMobileSteps.java:30)
+	at ✽.Validate the GET List response(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:16)
+
+  Then Log the GET List results                                                         # StepDefinations.GET_ViewCustomerByMobileSteps.log_the_get_list_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the DELETE Customer request for invalid user id&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for INVALID DATA&quot;](4)" classname="TestRunner.TestRunner" time="0.727">
+    <failure message="When the customer id is wrong it is deleting some data from the backend  expected [404] but found [200]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: When the customer id is wrong it is deleting some data from the backend  expected [404] but found [200]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.DELETE_Customer_Steps.validate_the_delete_response_for_invalid_data(DELETE_Customer_Steps.java:40)
+	at ✽.Validate the DELETE response for invalid data(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:21)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: To validate the DELETE Customer request for invalid user id # src/test/resources/Features/OnlineVegStore_InvalidData.feature:19
+  Given Enter the base URI and DELETE Customer request "-1"           # StepDefinations.DELETE_Customer_Steps.enter_the_base_uri_and_delete_customer_request(java.lang.String)
+  When Validate the DELETE response for invalid data                  # StepDefinations.DELETE_Customer_Steps.validate_the_delete_response_for_invalid_data()
+      java.lang.AssertionError: When the customer id is wrong it is deleting some data from the backend  expected [404] but found [200]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at StepDefinations.DELETE_Customer_Steps.validate_the_delete_response_for_invalid_data(DELETE_Customer_Steps.java:40)
+	at ✽.Validate the DELETE response for invalid data(file:///E:/Projects/TestingProjects/EventManagementSystem_Restassured/src/test/resources/Features/OnlineVegStore_InvalidData.feature:21)
+
+  Then Log the DELETE results                                         # StepDefinations.DELETE_Customer_Steps.log_the_delete_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the POST Add Customer  request&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for valid data&quot;](5)" classname="TestRunner.TestRunner" time="0.956">
+    <system-out><![CDATA[
+Scenario: To validate the POST Add Customer  request     # src/test/resources/Features/OnlineVegStore_ValidData.feature:3
+  Given Enter the base URI and POST Add Customer request # StepDefinations.POST_Add_Customer_steps.enter_the_base_uri_and_post_add_customer_request()
+  When Validate the POST response                        # StepDefinations.POST_Add_Customer_steps.validate_the_post_response()
+===== POST Add Customer Logs =====
+Timestamp: 2025-08-13T15:29:32.800782800
+Status Code: 200
+Customer List from Response:
+
+--- Customer 1 ---
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+*** This is the customer from Excel ***
+
+--- Customer 2 ---
+ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+
+--- Customer 3 ---
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+*** This is the customer from Excel ***
+==================================
+
+  Then Log the POST results                              # StepDefinations.POST_Add_Customer_steps.log_the_post_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the GET View Customer List  request&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for valid data&quot;](6)" classname="TestRunner.TestRunner" time="0.93">
+    <system-out><![CDATA[
+Scenario: To validate the GET View Customer List  request     # src/test/resources/Features/OnlineVegStore_ValidData.feature:8
+  Given Enter the base URI and GET View Customer list request # StepDefinations.GET_View_Customer_List_Steps.enter_the_base_uri_and_get_view_customer_list_request()
+  When Validate the GET by ID response                        # StepDefinations.GET_View_Customer_List_Steps.validate_the_get_by_id_response()
+===== GET View Customer List Logs =====
+Timestamp: 2025-08-13T15:29:33.673769
+Status Code: 200
+Customer List:
+Customer ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+----------------------------------
+Customer ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+----------------------------------
+
+  Then Log the GET by ID results                              # StepDefinations.GET_View_Customer_List_Steps.log_the_get_by_id_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the GET View Customer by Id request&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for valid data&quot;](7)" classname="TestRunner.TestRunner" time="0.877">
+    <system-out><![CDATA[
+Scenario: To validate the GET View Customer by Id request             # src/test/resources/Features/OnlineVegStore_ValidData.feature:13
+  Given Enter the base URI and GET View Customer by Id request "1001" # StepDefinations.GET_ViewCustomerByID_Steps.enter_the_base_uri_and_get_view_customer_by_id_request(java.lang.String)
+  When Validate the GET by Class response                             # StepDefinations.GET_ViewCustomerByID_Steps.validate_the_get_by_class_response()
+===== GET Customer By ID Logs =====
+Timestamp: 2025-08-13T15:29:34.559733600
+Status Code: 200
+Customer Details:
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+===================================
+
+  Then Log the GET by Class results                                   # StepDefinations.GET_ViewCustomerByID_Steps.log_the_get_by_class_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the GET View Customer by Mobile request&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for valid data&quot;](8)" classname="TestRunner.TestRunner" time="0.781">
+    <system-out><![CDATA[
+Scenario: To validate the GET View Customer by Mobile request                   # src/test/resources/Features/OnlineVegStore_ValidData.feature:18
+  Given Enter the base URI and GET View Customer by Mobile request "3214567890" # StepDefinations.GET_ViewCustomerByMobileSteps.enter_the_base_uri_and_get_view_customer_by_mobile_request(java.lang.String)
+  When Validate the GET List response                                           # StepDefinations.GET_ViewCustomerByMobileSteps.validate_the_get_list_response()
+===== GET Customer By Mobile Logs =====
+Timestamp: 2025-08-13T15:29:35.362620600
+Status Code: 200
+Customer Details:
+ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+=======================================
+
+  Then Log the GET List results                                                 # StepDefinations.GET_ViewCustomerByMobileSteps.log_the_get_list_results()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;To validate the DELETE Customer request&quot;, &quot;To validate the OnlineVegStore API endpoints with the given requests for valid data&quot;](9)" classname="TestRunner.TestRunner" time="0.898">
+    <system-out><![CDATA[
+Scenario: To validate the DELETE Customer request             # src/test/resources/Features/OnlineVegStore_ValidData.feature:23
+  Given Enter the base URI and DELETE Customer request "1001" # StepDefinations.DELETE_Customer_Steps.enter_the_base_uri_and_delete_customer_request(java.lang.String)
+  When Validate the DELETE response                           # StepDefinations.DELETE_Customer_Steps.validate_the_delete_response()
+----- DELETE Response Log -----
+Timestamp: 2025-08-13T15:29:36.237711100
+Status Code: 200
+Customer ID: 1002
+Customer Name: Priya
+Customer Mobile: 3214567890
+Customer Email: priya@test.com
+Customer Address: Coimbatore
+Customer Username: Priya
+Customer Password: Priya@3214
+--------------------------------
+
+  Then Log the DELETE results                                 # StepDefinations.DELETE_Customer_Steps.log_the_delete_results()
+]]></system-out>
+  </testcase>
+</testsuite>

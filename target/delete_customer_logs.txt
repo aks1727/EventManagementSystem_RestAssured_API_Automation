@@ -1,0 +1,24 @@
+----- DELETE Response Log -----
+Timestamp: 2025-08-13T15:04:37.275567800
+Status Code: 200
+Customer ID: 1002
+Customer Name: Priya
+Customer Mobile: 3214567890
+Customer Email: priya@test.com
+Customer Address: Coimbatore
+Customer Username: Priya
+Customer Password: Priya@3214
+--------------------------------
+
+----- DELETE Response Log -----
+Timestamp: 2025-08-13T15:29:36.237711100
+Status Code: 200
+Customer ID: 1002
+Customer Name: Priya
+Customer Mobile: 3214567890
+Customer Email: priya@test.com
+Customer Address: Coimbatore
+Customer Username: Priya
+Customer Password: Priya@3214
+--------------------------------
+

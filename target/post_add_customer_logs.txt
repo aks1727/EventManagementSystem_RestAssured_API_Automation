@@ -1,0 +1,68 @@
+===== POST Add Customer Logs =====
+Timestamp: 2025-08-13T15:04:34.222413500
+Status Code: 200
+Customer List from Response:
+
+--- Customer 1 ---
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+*** This is the customer from Excel ***
+
+--- Customer 2 ---
+ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+
+--- Customer 3 ---
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+*** This is the customer from Excel ***
+==================================
+===== POST Add Customer Logs =====
+Timestamp: 2025-08-13T15:29:32.800782800
+Status Code: 200
+Customer List from Response:
+
+--- Customer 1 ---
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+*** This is the customer from Excel ***
+
+--- Customer 2 ---
+ID: 1002
+Name: Priya
+Mobile: 3214567890
+Email: priya@test.com
+Address: Coimbatore
+Username: Priya
+Password: Priya@3214
+
+--- Customer 3 ---
+ID: 1001
+Name: Rakesh
+Mobile: 1234567890
+Email: rakesh@123.com
+Address: Chennai
+Username: Rakesh
+Password: Rakesh@1234
+*** This is the customer from Excel ***
+==================================
